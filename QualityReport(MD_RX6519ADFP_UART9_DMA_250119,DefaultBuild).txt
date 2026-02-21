@@ -1,0 +1,299 @@
+QualityReport
+2025年1月19日 10:23:02
+
+------ Start build(MD_RX6519ADFP_UART9_DMA_250119, DefaultBuild) ------
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RX\V3.06.00\Bin\ccrx.exe src\smc_gen\Config_SCI9\Config_SCI9_user.c -isa=rxv2 -fpu -lang=c99 -include=src\smc_gen\Config_DMAC1 -include=src\smc_gen\Config_DMAC0 -include=src\smc_gen\Config_PORT -include=src\smc_gen\Config_SCI9 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx65n\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx65n -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx65n -include=src\smc_gen\r_bsp -include=src\smc_gen\general -include=src\smc_gen\Config_CMT0 -debug -g_line -nologo -output=obj=DefaultBuild\Config_SCI9_user.obj -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_24c14171e1a54400b75f35c91c3166c3asui11k2.22z
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RX\V3.06.00\Bin\rlink.exe -MAKEUD=DefaultBuild\MD_RX6519ADFP_UART9_DMA_250119.lk.ud -subcommand=DefaultBuild\MD_RX6519ADFP_UART9_DMA_250119.clnk
+Renesas Optimizing Linker Completed
+------ Build ended(Error:0, Warning:0)(MD_RX6519ADFP_UART9_DMA_250119, DefaultBuild) ------
+
+--- CommandFile 1 ---
+DefaultBuild\MD_RX6519ADFP_UART9_DMA_250119.clnk :
+-library=DefaultBuild\MD_RX6519ADFP_UART9_DMA_250119.lib
+-input=DefaultBuild\MD_RX6519ADFP_UART9_DMA_250119.obj
+-input=DefaultBuild\Config_CMT0.obj
+-input=DefaultBuild\Config_CMT0_user.obj
+-input=DefaultBuild\r_cg_hardware_setup.obj
+-input=DefaultBuild\r_smc_cgc.obj
+-input=DefaultBuild\r_smc_cgc_user.obj
+-input=DefaultBuild\r_smc_interrupt.obj
+-input=DefaultBuild\hwsetup.obj
+-input=DefaultBuild\dbsct.obj
+-input=DefaultBuild\lowlvl.obj
+-input=DefaultBuild\lowsrc.obj
+-input=DefaultBuild\mcu_locks.obj
+-input=DefaultBuild\resetprg.obj
+-input=DefaultBuild\r_bsp_common.obj
+-input=DefaultBuild\r_bsp_cpu.obj
+-input=DefaultBuild\r_bsp_interrupts.obj
+-input=DefaultBuild\r_bsp_locking.obj
+-input=DefaultBuild\r_bsp_mcu_startup.obj
+-input=DefaultBuild\r_bsp_software_interrupt.obj
+-input=DefaultBuild\r_rx_intrinsic_functions.obj
+-input=DefaultBuild\sbrk.obj
+-input=DefaultBuild\mcu_clocks.obj
+-input=DefaultBuild\mcu_init.obj
+-input=DefaultBuild\mcu_interrupts.obj
+-input=DefaultBuild\mcu_mapped_interrupts.obj
+-input=DefaultBuild\vecttbl.obj
+-input=DefaultBuild\Pin.obj
+-input=DefaultBuild\Config_SCI9.obj
+-input=DefaultBuild\Config_SCI9_user.obj
+-input=DefaultBuild\Config_PORT.obj
+-input=DefaultBuild\Config_PORT_user.obj
+-input=DefaultBuild\Config_DMAC0.obj
+-input=DefaultBuild\Config_DMAC0_user.obj
+-input=DefaultBuild\Config_DMAC1.obj
+-input=DefaultBuild\Config_DMAC1_user.obj
+-input=DefaultBuild\r_cg_dmac_user.obj
+-noprelink
+-output=DefaultBuild\MD_RX6519ADFP_UART9_DMA_250119.abs
+-vect=_undefined_interrupt_source_isr
+-list=DefaultBuild\MD_RX6519ADFP_UART9_DMA_250119.map
+-show=symbol,total_size
+-nooptimize
+-start=SU,SI,B_1,R_1,B_2,R_2,B,R/00000004,PResetPRG,C_1,C_2,C,C$*,D*,W*,L,P/FFF00000,EXCEPTVECT/FFFFFF80,RESETVECT/FFFFFFFC
+-rom=D=R,D_1=R_1,D_2=R_2
+-nologo
+-end
+-input=DefaultBuild\MD_RX6519ADFP_UART9_DMA_250119.abs
+-output=DefaultBuild\MD_RX6519ADFP_UART9_DMA_250119.mot
+-form=stype
+-exit
+
+
+--- SHA1 hash value of output files ---
+C:\csproject\MD2025\MD_RX6519ADFP_UART9_DMA_250119\DefaultBuild\MD_RX6519ADFP_UART9_DMA_250119.abs: b8ebef721faed6ea7b5832a293775ba19e524e72
+C:\csproject\MD2025\MD_RX6519ADFP_UART9_DMA_250119\DefaultBuild\MD_RX6519ADFP_UART9_DMA_250119.mot: c4ef814431556faaa2be073d30e22f5c2cb46870
+
+
+--- System Information ---
+*OS Version
+ Microsoft Windows 10 Enterprise (-, 10.0.19045, WOW64)
+*Language
+ 中文(中国)
+*.NET Framework Version
+ Microsoft .NET Framework 4 [.NET 4.8 or later] (528372)
+
+--- Application Information ---
+*Product Name
+ CS+ for CC
+*Package Version
+ V8.12.00  [06 Jun 2024]
+*Version
+ V9.12.00.03 [17 May 2024]
+*Assembly Version
+ 3.12.10.1
+*Sales Area
+ Global
+*Product License
+ Compiler Professional V2 for RX (CC-RX) Node Locked License(permanent); Compiler V1 for RX (CC-RX) Node Locked License(permanent); Compiler Professional V1 for RL78 (CC-RL) Node Locked License(permanent); Compiler Professional V3 for RX (CC-RX) Node Locked License(permanent); 
+*Execution Place
+ C:\Program Files (x86)\Renesas Electronics\CS+\CC
+*Memory Usage
+ *Private Working Set
+  699 MB
+ *Number of GDI Objects
+  2093
+ *Number of USER Objects
+  1473
+ *Opened Files
+  8 editors, 8 files, 46 KB
+
+--- Build Tool Plug-in Information ---
+RH850 Build tool CC-RH Plug-in
+ *Version
+  V8.09.00.00 [07 Oct 2022]
+ *Assembly Version
+  1.1.10.12
+ *DLL File Name
+  BuildToolCCRH.dll
+RL78 Build tool CC-RL Plug-in
+ *Version
+  V8.11.00.00 [29 Sep 2023]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  BuildToolCCRL.dll
+RX Build tool CC-RX Plug-in
+ *Version
+  V8.09.00.00 [07 Oct 2022]
+ *Assembly Version
+  3.12.10.1
+ *DLL File Name
+  BuildToolCCRX.dll
+RH850 Build tool GHS CCRH850 Plug-in
+ *Version
+  V1.09.00.00 [27 Mar 2024]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  BuildToolGHSCCRH850.dll
+
+--- Debug Tool Plug-in Information ---
+Debugger Collection Plug-in
+ *Version
+  V8.12.00.03 [23 May 2024]
+ *Assembly Version
+  2.12.10.1
+ *DLL File Name
+  DebugToolCollection.dll
+
+--- Other Plug-in Information ---
+Code Generator Plug-in for RH850(-)
+ *Version
+  -
+ *Assembly Version
+  -
+ *DLL File Name
+  -
+Code Generator Plug-in
+ *Version
+  V4.08.06.01 [28 Oct 2022]
+ *Assembly Version
+  3.0.0.0
+ *DLL File Name
+  CodePart.dll
+Code Generator/PinView Plug-in(-)
+ *Version
+  -
+ *Assembly Version
+  -
+ *DLL File Name
+  -
+Debug Console Plug-in
+ *Version
+  V8.09.00.03 [24 Nov 2022]
+ *Assembly Version
+  8.9.0.0
+ *DLL File Name
+  DebugConsole.dll
+Quick and Effective tool solution - QE
+ *Version
+  V9.12.00.01 [08 Apr 2024]
+ *Assembly Version
+  1.15.10.16
+ *DLL File Name
+  InCarTools.dll
+Pin Configurator Plug-in
+ *Version
+  V1.54.01.01 [31 Jul 2014]
+ *Assembly Version
+  1.6.10.23
+ *DLL File Name
+  PinConfig.dll
+Program Analyzer Plug-in
+ *Version
+  V4.13.00.03 [24 May 2023]
+ *Assembly Version
+  3.12.11.9
+ *DLL File Name
+  ProgramAnalyzer.dll
+IronPython Console Plug-in
+ *Version
+  V1.48.00.05 [23 May 2024]
+ *Assembly Version
+  1.6.10.23
+ *DLL File Name
+  PythonConsole.dll
+Editor plug-in DLL
+ *Version
+  V1.20.00.03 [20 May 2024]
+ *Assembly Version
+  1.1.0.0
+ *DLL File Name
+  SEditor.dll
+Smart Configurator for RH850 Communication Plug-in(-)
+ *Version
+  -
+ *Assembly Version
+  -
+ *DLL File Name
+  -
+Smart Configurator for RL78 Communication Plug-in(-)
+ *Version
+  -
+ *Assembly Version
+  -
+ *DLL File Name
+  -
+Smart Configurator for RX Communication Plug-in
+ *Version
+  V1.02.24.01 [05 Aug 2024]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  SmcCodePartRX.dll
+Stack Usage Tracer
+ *Version
+  V1.05.00.02 [30 Jul 2014]
+ *Assembly Version
+  1.30.11.15
+ *DLL File Name
+  Stk.dll
+Update Manager Plug-in
+ *Version
+  V2.03.00.02 [29 Oct 2018]
+ *Assembly Version
+  1.13.6.20
+ *DLL File Name
+  Update.dll
+
+Debug Tool Common Interface
+ *Version
+  V8.12.00.03 [23 May 2024]
+ *Assembly Version
+  3.12.10.1
+ *DLL File Name
+  CommonDebuggerInterface.dll
+Device Information Common Interface
+ *Version
+  V9.11.00.03 [13 Oct 2023]
+ *Assembly Version
+  3.0.0.0
+ *DLL File Name
+  DeviceInformation.dll
+
+--- Main Project Information ---
+C:\csproject\MD2025\MD_RX6519ADFP_UART9_DMA_250119\MD_RX6519ADFP_UART9_DMA_250119.mtpj
+Microcontroller Information
+ *R5F56519AxFP
+  *File Name: Version
+   RX_Productlist.xml: V3.150002
+   R5F56519AxFP_common.xml: V3.15.00
+   -: -
+   -: -
+   RX651.ddi: 2.30
+  
+
+Build Tool Information
+ *CC-RX
+   * Version of plug-in(*.dll)
+     V8.12.00.01 [10 Apr 2024]
+   * The Version of the Compiler Package
+     V3.06.00
+  
+
+Debug Tool Information
+ *RX E2 Lite
+  Debugger Library V8.12.00.03 [23 May 2024]
+  FFWE2RX.dll V.2.10.00.001
+  BFWE2LRX.s
+   LEVEL0 1.00.00.001
+   LEVEL1 1.11.00.001
+  Communi.dll 3.21.0.1
+  
+
+Other Tool Information
+ *None
+
+ *None
+
+ *Program Analyzer
+  *Version
+   V4.13.00.03 [24 May 2023]
+
+ *Smart Configurator
+ *None
+
+

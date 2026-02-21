@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>MD_RX6519ADFP_UART9_DMA_250119</name>
+	<comment></comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>com.renesas.smc.ui.pgsupport.SCContentBuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+		<buildCommand>
+			<name>org.eclipse.cdt.managedbuilder.core.genmakebuilder</name>
+			<triggers>clean,full,incremental,</triggers>
+			<arguments>
+			</arguments>
+		</buildCommand>
+		<buildCommand>
+			<name>org.eclipse.cdt.managedbuilder.core.ScannerConfigBuilder</name>
+			<triggers>full,incremental,</triggers>
+			<arguments>
+			</arguments>
+		</buildCommand>
+		<buildCommand>
+			<name>com.renesas.cdt.managedbuild.renesas.misrachecker.builder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>org.eclipse.cdt.core.cnature</nature>
+		<nature>org.eclipse.cdt.managedbuilder.core.managedBuildNature</nature>
+		<nature>org.eclipse.cdt.managedbuilder.core.ScannerConfigNature</nature>
+	</natures>
+	<linkedResources>
+		<link>
+			<name>Smart Configurator</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_CMT0</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_DMAC0</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_DMAC1</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_PORT</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_SCI9</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/general</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_config</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_pincfg</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_CMT0/Config_CMT0.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_CMT0/Config_CMT0.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_CMT0/Config_CMT0.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_CMT0/Config_CMT0.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_CMT0/Config_CMT0_user.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_CMT0/Config_CMT0_user.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_DMAC0/Config_DMAC0.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_DMAC0/Config_DMAC0.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_DMAC0/Config_DMAC0.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_DMAC0/Config_DMAC0.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_DMAC0/Config_DMAC0_user.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_DMAC0/Config_DMAC0_user.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_DMAC1/Config_DMAC1.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_DMAC1/Config_DMAC1.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_DMAC1/Config_DMAC1.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_DMAC1/Config_DMAC1.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_DMAC1/Config_DMAC1_user.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_DMAC1/Config_DMAC1_user.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_PORT/Config_PORT.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_PORT/Config_PORT.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_PORT/Config_PORT.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_PORT/Config_PORT.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_PORT/Config_PORT_user.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_PORT/Config_PORT_user.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_SCI9/Config_SCI9.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_SCI9/Config_SCI9.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_SCI9/Config_SCI9.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_SCI9/Config_SCI9.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/Config_SCI9/Config_SCI9_user.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/Config_SCI9/Config_SCI9_user.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_cg_cmt.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_cg_cmt.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_cg_dmac.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_cg_dmac.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_cg_dmac_user.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_cg_dmac_user.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_cg_hardware_setup.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_cg_hardware_setup.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_cg_macrodriver.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_cg_macrodriver.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_cg_port.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_cg_port.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_cg_sci.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_cg_sci.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_cg_userdefine.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_cg_userdefine.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_smc_cgc.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_smc_cgc.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_smc_cgc.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_smc_cgc.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_smc_cgc_user.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_smc_cgc_user.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_smc_entry.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_smc_entry.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_smc_interrupt.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_smc_interrupt.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/general/r_smc_interrupt.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/general/r_smc_interrupt.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/board</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/doc</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/platform.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/platform.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/readme.txt</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/readme.txt</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_config/r_bsp_config.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_config/r_bsp_config.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_config/r_bsp_config_readme.txt</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_config/r_bsp_config_readme.txt</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_config/r_bsp_interrupt_config.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_config/r_bsp_interrupt_config.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_pincfg/Pin.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_pincfg/Pin.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_pincfg/Pin.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_pincfg/Pin.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/board/generic_rx65n</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/board/user</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/doc/en</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/doc/ja</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/board/generic_rx65n/hwsetup.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/board/generic_rx65n/hwsetup.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/board/generic_rx65n/hwsetup.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/board/generic_rx65n/hwsetup.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/board/generic_rx65n/r_bsp.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/board/generic_rx65n/r_bsp.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/board/generic_rx65n/r_bsp_config_reference.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/board/generic_rx65n/r_bsp_config_reference.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/board/generic_rx65n/r_bsp_interrupt_config_reference.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/board/generic_rx65n/r_bsp_interrupt_config_reference.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/board/user/r_bsp.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/board/user/r_bsp.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/doc/en/r01an1685ej0751-rx-bsp.pdf</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/doc/en/r01an1685ej0751-rx-bsp.pdf</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/doc/ja/r01an1685jj0751-rx-bsp.pdf</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/doc/ja/r01an1685jj0751-rx-bsp.pdf</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/dbsct.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/dbsct.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/fsp_common_api.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/fsp_common_api.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/lowlvl.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/lowlvl.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/lowlvl.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/lowlvl.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/lowsrc.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/lowsrc.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/lowsrc.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/lowsrc.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/mcu_locks.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/mcu_locks.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_bsp_common.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_bsp_common.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_bsp_common.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_bsp_common.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_bsp_cpu.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_bsp_cpu.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_bsp_interrupts.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_bsp_interrupts.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_bsp_interrupts.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_bsp_interrupts.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_bsp_locking.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_bsp_locking.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_bsp_mcu_startup.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_bsp_mcu_startup.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_bsp_mcu_startup.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_bsp_mcu_startup.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_bsp_software_interrupt.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_bsp_software_interrupt.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_bsp_software_interrupt.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_bsp_software_interrupt.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_fsp_error.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_fsp_error.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_rtos.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_rtos.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_rx_compiler.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_rx_compiler.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_rx_intrinsic_functions.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_rx_intrinsic_functions.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_rx_intrinsic_functions.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_rx_intrinsic_functions.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/r_typedefs.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/r_typedefs.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/resetprg.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/resetprg.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/sbrk.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/sbrk.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/all/sbrk.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/all/sbrk.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/mcu_clocks.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/mcu_clocks.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/mcu_clocks.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/mcu_clocks.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/mcu_info.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/mcu_info.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/mcu_init.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/mcu_init.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/mcu_init.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/mcu_init.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/mcu_interrupts.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/mcu_interrupts.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/mcu_interrupts.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/mcu_interrupts.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/mcu_locks.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/mcu_locks.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/mcu_mapped_interrupts.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/mcu_mapped_interrupts.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/mcu_mapped_interrupts.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/mcu_mapped_interrupts.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/mcu_mapped_interrupts_private.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/mcu_mapped_interrupts_private.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/r_bsp_cpu.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/r_bsp_cpu.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/r_bsp_locking.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/r_bsp_locking.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/register_access</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/vecttbl.c</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/vecttbl.c</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/vecttbl.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/vecttbl.h</location>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/register_access/ccrx</name>
+			<type>2</type>
+			<locationURI>virtual:/virtual</locationURI>
+		</link>
+		<link>
+			<name>Smart Configurator/r_bsp/mcu/rx65n/register_access/ccrx/iodefine.h</name>
+			<type>1</type>
+			<location>C:/A_sw_workspace/e2s_workspace/e2workspace_202510/RX6519_UART9_DMA/MD_RX6519ADFP_UART9_DMA_250119/src/smc_gen/r_bsp/mcu/rx65n/register_access/ccrx/iodefine.h</location>
+		</link>
+	</linkedResources>
+</projectDescription>

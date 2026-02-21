@@ -1,0 +1,3 @@
+com.renesas.cdt.managedbuild.renesas.ccrx.common.option.checkRtos=unusedRtos
+com.renesas.cdt.managedbuild.renesas.ccrx.linker.option.optimizeHistory=com.renesas.cdt.managedbuild.renesas.ccrx.linker.option.optimize.noOptimize
+eclipse.preferences.version=1

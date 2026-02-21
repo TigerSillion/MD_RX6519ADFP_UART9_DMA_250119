@@ -1,0 +1,11 @@
+Saturday, Feb 21, 2026, 20:32:40
+
+<Compiler package version>
+Renesas_RXC: v3.06.00 -> Renesas_RXC: v3.06.00
+
+<IDE version>
+CubeSuite+: V8.12.00  [06 Jun 2024]
+
+<Moved to the User-defined option(DefaultBuild)>
+ (Compiler Options)
+-g_line
